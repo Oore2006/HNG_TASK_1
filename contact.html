@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | HNG Task</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="About.html" href="about.html">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="About.html">About Me</a>
+
+    </nav>
+  <main>
+    <h1>Contact Us</h1>
+    <form id="contactForm">
+      <label for="name">Full Name</label>
+      <input id="name" data-testid="test-contact-name" type="text" required />
+
+      <label for="email">Email</label>
+      <input id="email" data-testid="test-contact-email" type="email" required />
+
+      <label for="subject">Subject</label>
+      <input id="subject" data-testid="test-contact-subject" type="text" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" data-testid="test-contact-message" minlength="10" required></textarea>
+
+      <button type="submit" data-testid="test-contact-submit">Send</button>
+    </form>
+
+    <p id="successMessage" data-testid="test-contact-success" style="display:none; color:green;">
+      Message sent successfully!
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
